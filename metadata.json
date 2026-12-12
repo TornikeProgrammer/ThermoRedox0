@@ -1,0 +1,6 @@
+{
+  "name": "ქიმია და ენერგია — სამეცნიერო გამოფენა",
+  "description": "საგანმანათლებლო პლატფორმა ქიმიური რეაქციების, სითბური ეფექტების, ჟანგვა-აღდგენითი პროცესებისა და წყალბადის საწვავი ელემენტის შესახებ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
